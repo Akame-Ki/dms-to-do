@@ -1,0 +1,24 @@
+{
+    "id": "dmsToDo",
+    "name": "To-Do",
+    "description": "Task list available from the bar and the launcher (Super+Space)",
+    "version": "0.1.0",
+    "author": "Akame",
+    "type": "composite",
+    "capabilities": [
+        "dankbar-widget",
+        "launcher"
+    ],
+    "components": {
+        "widget": "./TodoWidget.qml",
+        "launcher": "./TodoLauncher.qml"
+    },
+    "settings": "./TodoSettings.qml",
+    "trigger": "todo",
+    "icon": "checklist",
+    "requires_dms": ">=2.0.0",
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}
